@@ -1,0 +1,35 @@
+/* 🎨 Couleurs principales */
+.bg-c-1 { background-color: #e7e2f3; } /* Light Lavender */
+.bg-c-2 { background-color: #a7b2e6; } /* Soft Periwinkle */
+.bg-c-3 { background-color: #688cca; } /* Medium Blue */
+.bg-c-4 { background-color: #496d9c; } /* Steel Blue */
+.bg-c-5 { background-color: #2d3c67; } /* Dark Navy Blue */
+
+/* 🎨 Couleurs accent */
+.bg-accentblue { background-color: #4F6DF5; }
+.bg-accentpurple { background-color: #7E57C2; }
+.bg-accentgreen { background-color: #43A047; }
+.bg-accentred { background-color: #E53935; }
+
+/* Sidebar Header */
+.sidebar-header { background-color: #2a5ab3; }
+
+/* 🌟 Bouton principal */
+.btn-primary {
+  background-color: rgb(37 99 235);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.btn-primary:hover { background-color: rgb(29 78 216); }
+.btn-primary:focus { outline: 2px solid rgb(59 130 246); }
+
+/* Reset général */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f7fb;
+}
